@@ -1,0 +1,129 @@
+{
+  "destinations": [
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "slug": "kenya",
+      "shortDescription": "Maasai Mara, Tsavo, Lake Nakuru, Amboseli",
+      "description": "Picture this: A lioness emerges from golden grass just twenty feet away, her amber eyes meeting yours in a moment of pure wilderness magic. This is Kenya—where safari dreams come alive and the Big Five roam freely across landscapes that have captivated adventurers for generations.",
+      "highlights": ["Maasai Mara", "Tsavo", "Lake Nakuru", "Amboseli"],
+      "image": "/images/destinations/kenya.jpg",
+      "featured": true
+    },
+    {
+      "id": "tanzania",
+      "name": "Tanzania",
+      "slug": "tanzania",
+      "shortDescription": "Serengeti, Ngorongoro, Tarangire",
+      "description": "Tanzania is where safari legends were born. From the endless plains of the Serengeti to the wildlife-packed crater of Ngorongoro, this is East Africa at its most spectacular—a land where ancient rhythms still pulse through vast wilderness areas largely unchanged since the dawn of time.",
+      "highlights": ["Serengeti", "Ngorongoro", "Tarangire"],
+      "image": "/images/destinations/tanzania.jpg",
+      "featured": true
+    },
+    {
+      "id": "rwanda",
+      "name": "Rwanda",
+      "slug": "rwanda",
+      "shortDescription": "Volcanoes National Park",
+      "description": "In Rwanda's misty mountain forests, magic happens. One moment you're trekking through bamboo groves, the next you're sitting twenty feet from a 400-pound silverback gorilla whose eyes seem to peer directly into your soul. This is a primate paradise—a conservation success story that delivers the most emotional wildlife encounters on Earth.",
+      "highlights": ["Volcanoes National Park"],
+      "image": "/images/destinations/rwanda.jpg",
+      "featured": false
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "slug": "uganda",
+      "shortDescription": "Bwindi Impenetrable National Park",
+      "description": "Uganda earned its nickname 'Pearl of Africa' for good reason. From chimpanzee tracking in Kibale's ancient forests to gorilla encounters in Bwindi's impenetrable mountains, Uganda offers the continent's most diverse primate experiences alongside spectacular bird life and dramatic landscapes.",
+      "highlights": ["Bwindi Impenetrable National Park"],
+      "image": "/images/destinations/uganda.jpg",
+      "featured": false
+    },
+    {
+      "id": "zanzibar",
+      "name": "Zanzibar",
+      "slug": "zanzibar",
+      "shortDescription": "Stone Town, Zanzibar Beaches",
+      "description": "After days of tracking the Big Five, Zanzibar awaits like a dream. This spice island paradise offers pristine beaches where dhows sail turquoise waters and Stone Town's ancient streets whisper tales of sultans and spice traders. It's the perfect finale to any East African adventure.",
+      "highlights": ["Stone Town", "Zanzibar Beaches"],
+      "image": "/images/destinations/zanzibar.jpg",
+      "featured": false
+    }
+  ],
+  "services": [
+    {
+      "id": "family",
+      "name": "Family Adventures",
+      "slug": "family",
+      "shortDescription": "Educational wildlife encounters for all ages",
+      "description": "Transform family time into lifelong memories with safaris designed for all ages. Our family packages include educational wildlife encounters, cultural visits to Maasai villages, and accommodations that welcome children with open arms.",
+      "featured": "Kenya Family Discovery - 7 days exploring the Maasai Mara and Lake Nakuru",
+      "price": "From $2,500 per person",
+      "duration": "7-10 days",
+      "image": "/images/services/family.jpg"
+    },
+    {
+      "id": "romantic",
+      "name": "Romantic Escapes",
+      "slug": "romantic",
+      "shortDescription": "Honeymoon and couples packages",
+      "description": "Celebrate love surrounded by Africa's most breathtaking landscapes. Our honeymoon and couples packages feature private game drives, candlelit dinners under starlit skies, and intimate luxury accommodations.",
+      "featured": "Romantic Kenya & Zanzibar - 10 days combining safari adventure with an Indian Ocean paradise",
+      "price": "From $4,500 per couple",
+      "duration": "10-14 days",
+      "image": "/images/services/romantic.jpg"
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury Adventures",
+      "slug": "luxury",
+      "shortDescription": "Premium camps and exclusive access",
+      "description": "Experience East Africa's finest camps and lodges while enjoying exclusive access to private conservancies and personalised service that exceeds all expectations.",
+      "featured": "Luxury Tanzania Circuit - 12 days in premium accommodations across Serengeti, Ngorongoro, and Tarangire",
+      "price": "From $8,000 per person",
+      "duration": "12-21 days",
+      "image": "/images/services/luxury.jpg"
+    },
+    {
+      "id": "group",
+      "name": "Group Expeditions",
+      "slug": "group",
+      "shortDescription": "Perfect for friends and corporate retreats",
+      "description": "Perfect for friends, clubs, or corporate retreats. Group safaris combine the excitement of shared adventures with personalised attention from dedicated guides.",
+      "featured": "East Africa Grand Tour - 14 days across Kenya, Tanzania, and Rwanda",
+      "price": "From $3,200 per person",
+      "duration": "14-21 days",
+      "image": "/images/services/group.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Maria González",
+      "location": "Madrid, Spain",
+      "text": "Larry made our honeymoon absolutely magical. His passion for wildlife and perfect Spanish made everything so much more meaningful. We saw the Big Five and fell in love with Africa!",
+      "rating": 5,
+      "trip": "Romantic Kenya & Zanzibar",
+      "date": "2024-03-15"
+    },
+    {
+      "id": 2,
+      "name": "James Miller",
+      "location": "New York, USA",
+      "text": "Incredible experience! Larry's knowledge of animal behavior is unmatched. We got shots of lions hunting that would make National Geographic jealous.",
+      "rating": 5,
+      "trip": "Photography Safari Kenya",
+      "date": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "name": "The Johnson Family",
+      "location": "London, UK",
+      "text": "Our kids are still talking about the safari months later. Larry made it educational and fun for everyone. Best family vacation ever!",
+      "rating": 5,
+      "trip": "Kenya Family Discovery",
+      "date": "2024-01-10"
+    }
+  ]
+}

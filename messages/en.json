@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "title": "Por Africa Safaris - Discover East Africa's Hidden Treasures",
+    "description": "Discover East Africa with Por Africa Safaris - Kenya's premier bilingual safari operator. Expert Spanish & English guiding with Larry 'El Rey' Mwanzia. Book authentic wildlife adventures across Kenya, Tanzania, Rwanda & Uganda."
+  },
+  "navigation": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "hero": {
+    "headline": "Discover East Africa's Hidden Treasures",
+    "subheadline": "Authentic safaris in Spanish and English with Kenya's most experienced bilingual guide",
+    "description": "Experience the thundering hooves of the Great Migration, the gentle giants of Rwanda's mountains, and the crystal waters of Zanzibar—all guided by Larry 'El Rey' Mwanzia, East Africa's premier bilingual safari expert with over 15 years of transforming dreams into unforgettable adventures.",
+    "primaryCta": "Start Planning Your Dream Safari",
+    "secondaryCta": "Meet Our Expert Guide"
+  },
+  "about": {
+    "title": "About Us",
+    "companyStory": {
+      "headline": "Born from passion, built on expertise",
+      "content": "Since 2008, Por Africa Safaris has been East Africa's premier bilingual safari specialist, bridging cultures and connecting adventurers with the continent's most spectacular wildlife experiences. Founded as a Kenyan-owned company with deep local roots, we've built our reputation on one simple promise: authentic experiences that transform lives."
+    },
+    "guide": {
+      "headline": "Your guide to East Africa's greatest adventures",
+      "name": "Larry 'El Rey' Mwanzia",
+      "description": "Larry Mwanzia didn't earn the nickname 'El Rey' (The King) by accident. With over 15 years of guiding adventurers through East Africa's most spectacular wilderness areas, Larry has become legendary for his uncanny ability to find the Big Five, his encyclopedic knowledge of animal behaviour, and his gift for making every guest feel like they're discovering Africa's secrets for the first time.",
+      "achievements": [
+        "15+ years of professional guiding experience",
+        "Certified by the Kenya Professional Safari Guides Association",
+        "Fluent in English, Spanish, and Swahili",
+        "Specialist in Big Five tracking and primate experiences",
+        "500+ five-star reviews from international guests"
+      ]
+    }
+  },
+  "services": {
+    "title": "Safari Packages",
+    "headline": "Every adventure crafted just for you",
+    "family": {
+      "title": "Family Adventures",
+      "description": "Transform family time into lifelong memories with safaris designed for all ages. Our family packages include educational wildlife encounters, cultural visits to Maasai villages, and accommodations that welcome children with open arms.",
+      "featured": "Kenya Family Discovery - 7 days exploring the Maasai Mara and Lake Nakuru"
+    },
+    "romantic": {
+      "title": "Romantic Escapes",
+      "description": "Celebrate love surrounded by Africa's most breathtaking landscapes. Our honeymoon and couples packages feature private game drives, candlelit dinners under starlit skies, and intimate luxury accommodations.",
+      "featured": "Romantic Kenya & Zanzibar - 10 days combining safari adventure with an Indian Ocean paradise"
+    },
+    "luxury": {
+      "title": "Luxury Adventures",
+      "description": "Experience East Africa's finest camps and lodges while enjoying exclusive access to private conservancies and personalised service that exceeds all expectations.",
+      "featured": "Luxury Tanzania Circuit - 12 days in premium accommodations across Serengeti, Ngorongoro, and Tarangire"
+    },
+    "group": {
+      "title": "Group Expeditions",
+      "description": "Perfect for friends, clubs, or corporate retreats. Group safaris combine the excitement of shared adventures with personalised attention from dedicated guides.",
+      "featured": "East Africa Grand Tour - 14 days across Kenya, Tanzania, and Rwanda"
+    }
+  },
+  "destinations": {
+    "title": "Destinations",
+    "kenya": {
+      "name": "Kenya",
+      "opening": "Picture this: A lioness emerges from golden grass just twenty feet away, her amber eyes meeting yours in a moment of pure wilderness magic. This is Kenya—where safari dreams come alive and the Big Five roam freely across landscapes that have captivated adventurers for generations.",
+      "highlights": ["Maasai Mara", "Tsavo", "Lake Nakuru", "Amboseli"]
+    },
+    "tanzania": {
+      "name": "Tanzania",
+      "opening": "Tanzania is where safari legends were born. From the endless plains of the Serengeti to the wildlife-packed crater of Ngorongoro, this is East Africa at its most spectacular—a land where ancient rhythms still pulse through vast wilderness areas largely unchanged since the dawn of time.",
+      "highlights": ["Serengeti", "Ngorongoro", "Tarangire"]
+    },
+    "rwanda": {
+      "name": "Rwanda",
+      "opening": "In Rwanda's misty mountain forests, magic happens. One moment you're trekking through bamboo groves, the next you're sitting twenty feet from a 400-pound silverback gorilla whose eyes seem to peer directly into your soul. This is a primate paradise—a conservation success story that delivers the most emotional wildlife encounters on Earth.",
+      "highlights": ["Volcanoes National Park"]
+    },
+    "uganda": {
+      "name": "Uganda",
+      "opening": "Uganda earned its nickname 'Pearl of Africa' for good reason. From chimpanzee tracking in Kibale's ancient forests to gorilla encounters in Bwindi's impenetrable mountains, Uganda offers the continent's most diverse primate experiences alongside spectacular bird life and dramatic landscapes.",
+      "highlights": ["Bwindi Impenetrable National Park"]
+    },
+    "zanzibar": {
+      "name": "Zanzibar",
+      "opening": "After days of tracking the Big Five, Zanzibar awaits like a dream. This spice island paradise offers pristine beaches where dhows sail turquoise waters and Stone Town's ancient streets whisper tales of sultans and spice traders. It's the perfect finale to any East African adventure.",
+      "highlights": ["Stone Town", "Zanzibar Beaches"]
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Por Africa Safaris",
+    "expertise": {
+      "headline": "Unmatched Bilingual Expertise",
+      "content": "The only comprehensive Spanish-English safari operator in East Africa. While other companies offer basic translation services, we provide authentic bilingual experiences. Every aspect of your journey—from planning to guiding to cultural interactions—flows seamlessly in your preferred language."
+    },
+    "local": {
+      "headline": "Local Knowledge, Global Perspective",
+      "content": "Kenyan-owned with deep cultural connections. Since 2008, we've built relationships across East Africa that give our guests access to experiences unavailable to other operators. Our local ownership means supporting Kenyan families and communities with every booking."
+    },
+    "guide": {
+      "headline": "Larry 'El Rey' - Your Expert Guide",
+      "content": "15+ years of transforming safari dreams into reality. Larry's reputation extends far beyond his tracking abilities. His gift for storytelling, cultural interpretation, and creating magical moments has earned him hundreds of five-star reviews and repeat clients from around the world."
+    },
+    "sustainability": {
+      "headline": "Sustainable Tourism Leadership",
+      "content": "Adventures that protect and preserve. Every safari with Por Africa Safaris directly supports conservation efforts and local communities. We partner with conservancies, employ local guides, and ensure your adventure contributes to protecting East Africa's wilderness for future generations."
+    }
+  },
+  "contact": {
+    "title": "Contact & Booking",
+    "headline": "Get Your Custom Safari Quote",
+    "phone": "+254 XXX XXX XXX",
+    "whatsapp": "Available 24/7 for instant responses",
+    "email": "info@porafricasafaris.com",
+    "emailSpanish": "spanish@porafricasafaris.com",
+    "whyBookDirect": {
+      "headline": "Why Book Direct?",
+      "reasons": [
+        "Personal consultation with safari specialists",
+        "Best price guarantee",
+        "24/7 support before, during, and after your safari",
+        "Flexible payment plans available",
+        "Complete financial protection through KATO bonding"
+      ]
+    }
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "bookNow": "Book Now",
+    "getQuote": "Get Quote",
+    "viewDetails": "View Details",
+    "contactUs": "Contact Us",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "submit": "Submit",
+    "close": "Close"
+  }
+}

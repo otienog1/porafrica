@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/otien/build/timobo/**)",
+      "Bash(yarn add:*)",
+      "mcp__shadcn-ui-git__list_components",
+      "mcp__shadcn-ui-git__get_component",
+      "Bash(yarn dev)",
+      "mcp__playwright__browser_navigate",
+      "Bash(npm run dev:*)",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_close"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

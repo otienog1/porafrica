@@ -1,0 +1,33 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "destinations": "Destinations",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "destinations": "Destinations",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Discover East Africa's Hidden Treasures",
+    "subtitle": "Experience the thundering hooves of the Great Migration, the gentle giants of Rwanda's mountains, and the crystal waters of Zanzibar with Kenya's most experienced bilingual guide.",
+    "cta": {
+      "primary": "Start Your Adventure",
+      "secondary": "Learn More"
+    }
+  },
+  "footer": {
+    "description": "Por Africa Safaris has been creating unforgettable East African adventures since 2008. Let us share the magic of Kenya, Tanzania, Rwanda, Uganda, and Zanzibar with you.",
+    "quickLinks": "Quick Links",
+    "destinations": "Destinations",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "certifications": "KATO Certified • Bilingual Excellence • 15+ Years Experience"
+  }
+}

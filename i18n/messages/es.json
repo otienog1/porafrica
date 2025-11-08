@@ -1,0 +1,33 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "destinations": "Destinos",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "destinations": "Destinos",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Descubre los Tesoros Ocultos del Este de África",
+    "subtitle": "Experimenta el estruendo de la Gran Migración, los gentiles gigantes de las montañas de Ruanda, y las aguas cristalinas de Zanzíbar con el guía bilingüe más experimentado de Kenia.",
+    "cta": {
+      "primary": "Comienza Tu Aventura",
+      "secondary": "Aprende Más"
+    }
+  },
+  "footer": {
+    "description": "Por Africa Safaris ha estado creando aventuras inolvidables del Este de África desde 2008. Permítenos compartir la magia de Kenia, Tanzania, Ruanda, Uganda y Zanzíbar contigo.",
+    "quickLinks": "Enlaces Rápidos",
+    "destinations": "Destinos",
+    "contactInfo": "Información de Contacto",
+    "followUs": "Síguenos",
+    "rights": "Todos los derechos reservados.",
+    "certifications": "Certificado KATO • Excelencia Bilingüe • Más de 15 Años de Experiencia"
+  }
+}

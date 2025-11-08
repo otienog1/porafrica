@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "title": "Por África Safaris - Descubre los Tesoros Ocultos de África Oriental",
+    "description": "Descubre África Oriental con Por África Safaris - operador líder de safaris bilingües. Guías expertos en español e inglés con Larry 'El Rey' Mwanzia. Aventuras auténticas en Kenia, Tanzania, Ruanda y Uganda."
+  },
+  "navigation": {
+    "home": "Inicio",
+    "destinations": "Destinos",
+    "services": "Servicios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "terms": "Términos"
+  },
+  "hero": {
+    "headline": "Descubre los Tesoros Ocultos de África Oriental",
+    "subheadline": "Safaris auténticos en español e inglés con el guía bilingüe más experimentado de Kenia",
+    "description": "Experimenta el tronar de las pezuñas de la Gran Migración, los gentiles gigantes de las montañas de Ruanda, y las aguas cristalinas de Zanzíbar—todo guiado por Larry 'El Rey' Mwanzia, el experto en safaris bilingües premier de África Oriental con más de 15 años transformando sueños en aventuras inolvidables.",
+    "primaryCta": "Comienza a Planear tu Safari de Ensueño",
+    "secondaryCta": "Conoce a Nuestro Guía Experto"
+  },
+  "about": {
+    "title": "Acerca de Nosotros",
+    "companyStory": {
+      "headline": "Nacido de la pasión, construido con experiencia",
+      "content": "Desde 2008, Por África Safaris ha sido el especialista en safaris bilingües premier de África Oriental, conectando culturas y aventureros con las experiencias de vida silvestre más espectaculares del continente. Fundada como una empresa de propiedad keniana con raíces locales profundas, hemos construido nuestra reputación en una promesa simple: experiencias auténticas que transforman vidas."
+    },
+    "guide": {
+      "headline": "Tu guía a las aventuras más grandes de África Oriental",
+      "name": "Larry 'El Rey' Mwanzia",
+      "description": "Larry Mwanzia no se ganó el apodo de 'El Rey' por accidente. Con más de 15 años guiando aventureros a través de las áreas silvestres más espectaculares de África Oriental, Larry se ha vuelto legendario por su habilidad extraordinaria para encontrar los Cinco Grandes, su conocimiento enciclopédico del comportamiento animal, y su don para hacer que cada huésped sienta que está descubriendo los secretos de África por primera vez.",
+      "achievements": [
+        "15+ años de experiencia profesional en guías",
+        "Certificado por la Asociación de Guías Profesionales de Safari de Kenia",
+        "Fluido en inglés, español y suajili",
+        "Especialista en rastreo de los Cinco Grandes y experiencias de primates",
+        "500+ reseñas de cinco estrellas de huéspedes internacionales"
+      ]
+    }
+  },
+  "services": {
+    "title": "Paquetes de Safari",
+    "headline": "Cada aventura diseñada solo para ti",
+    "family": {
+      "title": "Aventuras Familiares",
+      "description": "Transforma el tiempo familiar en recuerdos para toda la vida con safaris diseñados para todas las edades. Nuestros paquetes familiares incluyen encuentros educativos con vida silvestre, visitas culturales a aldeas masái, y alojamientos que reciben a los niños con los brazos abiertos.",
+      "featured": "Descubrimiento Familiar de Kenia - 7 días explorando el Masái Mara y el Lago Nakuru"
+    },
+    "romantic": {
+      "title": "Escapadas Románticas",
+      "description": "Celebra el amor rodeado de los paisajes más impresionantes de África. Nuestros paquetes de luna de miel y parejas presentan safaris privados, cenas a la luz de las velas bajo cielos estrellados, y alojamientos de lujo íntimos.",
+      "featured": "Kenia y Zanzíbar Romántico - 10 días combinando aventura de safari con un paraíso del Océano Índico"
+    },
+    "luxury": {
+      "title": "Aventuras de Lujo",
+      "description": "Experimenta los mejores campamentos y lodges de África Oriental mientras disfrutas de acceso exclusivo a conservatorios privados y servicio personalizado que excede todas las expectativas.",
+      "featured": "Circuito de Lujo de Tanzania - 12 días en alojamientos premium a través del Serengeti, Ngorongoro, y Tarangire"
+    },
+    "group": {
+      "title": "Expediciones Grupales",
+      "description": "Perfecto para amigos, clubes, o retiros corporativos. Los safaris grupales combinan la emoción de aventuras compartidas con atención personalizada de guías dedicados.",
+      "featured": "Gran Tour de África Oriental - 14 días a través de Kenia, Tanzania, y Ruanda"
+    }
+  },
+  "destinations": {
+    "title": "Destinos",
+    "kenya": {
+      "name": "Kenia",
+      "opening": "Imagínate esto: Una leona emerge de la hierba dorada a solo veinte pies de distancia, sus ojos ámbar se encuentran con los tuyos en un momento de pura magia silvestre. Esto es Kenia—donde los sueños de safari cobran vida y los Cinco Grandes vagan libremente a través de paisajes que han cautivado a aventureros por generaciones.",
+      "highlights": ["Masái Mara", "Tsavo", "Lago Nakuru", "Amboseli"]
+    },
+    "tanzania": {
+      "name": "Tanzania",
+      "opening": "Tanzania es donde nacieron las leyendas de safari. Desde las llanuras infinitas del Serengeti hasta el cráter lleno de vida silvestre de Ngorongoro, esto es África Oriental en su máximo esplendor—una tierra donde ritmos antiguos aún pulsan a través de vastas áreas silvestres prácticamente sin cambios desde el amanecer del tiempo.",
+      "highlights": ["Serengeti", "Ngorongoro", "Tarangire"]
+    },
+    "rwanda": {
+      "name": "Ruanda",
+      "opening": "En los bosques montañosos brumosos de Ruanda, la magia sucede. Un momento estás caminando a través de arboledas de bambú, el siguiente estás sentado a veinte pies de un gorila de espalda plateada de 400 libras cuyos ojos parecen mirar directamente a tu alma. Este es un paraíso de primates—una historia de éxito de conservación que entrega los encuentros de vida silvestre más emotivos en la Tierra.",
+      "highlights": ["Parque Nacional de los Volcanes"]
+    },
+    "uganda": {
+      "name": "Uganda",
+      "opening": "Uganda se ganó su apodo de 'Perla de África' por una buena razón. Desde el rastreo de chimpancés en los bosques antiguos de Kibale hasta encuentros con gorilas en las montañas impenetrables de Bwindi, Uganda ofrece las experiencias de primates más diversas del continente junto con una vida de aves espectacular y paisajes dramáticos.",
+      "highlights": ["Parque Nacional Impenetrable de Bwindi"]
+    },
+    "zanzibar": {
+      "name": "Zanzíbar",
+      "opening": "Después de días rastreando los Cinco Grandes, Zanzíbar espera como un sueño. Este paraíso de isla de especias ofrece playas prístinas donde los dhows navegan aguas turquesas y las calles antiguas de Stone Town susurran cuentos de sultanes y comerciantes de especias. Es el final perfecto para cualquier aventura de África Oriental.",
+      "highlights": ["Stone Town", "Playas de Zanzíbar"]
+    }
+  },
+  "whyChooseUs": {
+    "title": "Por Qué Elegir Por África Safaris",
+    "expertise": {
+      "headline": "Experiencia Bilingüe Sin Igual",
+      "content": "El único operador integral de safaris español-inglés en África Oriental. Mientras otras compañías ofrecen servicios básicos de traducción, nosotros proporcionamos experiencias bilingües auténticas. Cada aspecto de tu viaje—desde la planificación hasta el guiado hasta las interacciones culturales—fluye sin problemas en tu idioma preferido."
+    },
+    "local": {
+      "headline": "Conocimiento Local, Perspectiva Global",
+      "content": "De propiedad keniana con conexiones culturales profundas. Desde 2008, hemos construido relaciones a través de África Oriental que dan a nuestros huéspedes acceso a experiencias no disponibles para otros operadores. Nuestra propiedad local significa apoyar a familias y comunidades kenianas con cada reserva."
+    },
+    "guide": {
+      "headline": "Larry 'El Rey' - Tu Guía Experto",
+      "content": "15+ años transformando sueños de safari en realidad. La reputación de Larry se extiende mucho más allá de sus habilidades de rastreo. Su don para contar historias, interpretación cultural, y crear momentos mágicos le ha ganado cientos de reseñas de cinco estrellas y clientes que regresan de todo el mundo."
+    },
+    "sustainability": {
+      "headline": "Liderazgo en Turismo Sostenible",
+      "content": "Aventuras que protegen y preservan. Cada safari con Por África Safaris apoya directamente los esfuerzos de conservación y las comunidades locales. Nos asociamos con conservatorios, empleamos guías locales, y aseguramos que tu aventura contribuya a proteger la vida silvestre de África Oriental para futuras generaciones."
+    }
+  },
+  "contact": {
+    "title": "Contacto y Reservas",
+    "headline": "Obtén tu Cotización Personalizada de Safari",
+    "phone": "+254 XXX XXX XXX",
+    "whatsapp": "Disponible 24/7 para respuestas instantáneas",
+    "email": "info@porafricasafaris.com",
+    "emailSpanish": "spanish@porafricasafaris.com",
+    "whyBookDirect": {
+      "headline": "¿Por Qué Reservar Directamente?",
+      "reasons": [
+        "Consulta personal con especialistas en safari",
+        "Garantía del mejor precio",
+        "Soporte 24/7 antes, durante, y después de tu safari",
+        "Planes de pago flexibles disponibles",
+        "Protección financiera completa a través de la fianza KATO"
+      ]
+    }
+  },
+  "common": {
+    "learnMore": "Aprende Más",
+    "bookNow": "Reservar Ahora",
+    "getQuote": "Obtener Cotización",
+    "viewDetails": "Ver Detalles",
+    "contactUs": "Contáctanos",
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "submit": "Enviar",
+    "close": "Cerrar"
+  }
+}
